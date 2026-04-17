@@ -11,6 +11,11 @@ package-lock.json
 dist/
 build/
 
+# Gradle
+.gradle/
+bin/
+!gradle-wrapper.jar
+
 # IDE
 .vscode/
 .idea/
